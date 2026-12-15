@@ -35,7 +35,7 @@ Prototyping → Stakeholder Evaluation → Iteration
 
 ## Deliverables
 - [Final Presentation](Final_Presentation.pdf)
-- [User Journey Video]((https://drive.google.com/file/d/1W6tDzsZZLpuJg93zhlinecBLMsb-fYqH/view?usp=drive_link))
+- [User Journey Video](https://drive.google.com/file/d/1W6tDzsZZLpuJg93zhlinecBLMsb-fYqH/view)((https://drive.google.com/file/d/1W6tDzsZZLpuJg93zhlinecBLMsb-fYqH/view?usp=drive_link))
 
 ## Project Status
 Conceptual prototype developed as a team project at
